@@ -1,4 +1,4 @@
-> **Ovia Inc fork** — We maintain this fork of [ArcheOne-AI/RoboScript](https://github.com/ArcheOne-AI/RoboScript). Ovia Inc modifications: documentation and evaluation notes are added at the top of this README over time; the code and content are otherwise unchanged from the fork point. Upstream credit: ArcheOne-AI. License: Apache-2.0 (see LICENSE).
+> **Ovia Inc fork**, We maintain this fork of [ArcheOne-AI/RoboScript](https://github.com/ArcheOne-AI/RoboScript). Ovia Inc modifications: documentation and evaluation notes are added at the top of this README over time; the code and content are otherwise unchanged from the fork point. Upstream credit: ArcheOne-AI. License: Apache-2.0 (see LICENSE).
 
 <p align="center">
   <picture>
@@ -96,7 +96,7 @@ Each component runs as its own service. Methods, benchmarks, embodiments and ski
 | Layer | What it does |
 |---|---|
 | Model gateway | Routes LLM calls to any provider, with session pinning and failover |
-| Agent plane | Agent loop, tool Hub, skills — limited to what a real robot can sense |
+| Agent plane | Agent loop, tool Hub, skills, limited to what a real robot can sense |
 | Control plane | Runs the learning protocol, holds ground truth. Only the official check decides success |
 | Services | Motion planning (cuRobo), perception (GroundingDINO, SAM 3), blob storage |
 
